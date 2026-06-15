@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Sistema Empresa" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="br.com.sistemaempresa.Launcher" />
+    <module name="sistema-empresa" />
+    <option name="VM_PARAMETERS" value="-Djavafx.cachedir=$PROJECT_DIR$/.javafx-cache --enable-native-access=javafx.graphics --sun-misc-unsafe-memory-access=allow" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

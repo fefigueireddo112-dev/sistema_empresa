@@ -1,0 +1,8 @@
+out/
+.javafx-cache/
+data/*.db
+data/*.tmp
+backups/
+exports/
+logs/
+.DS_Store

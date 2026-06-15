@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="JavaFX 21">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-base/21.0.2/javafx-base-21.0.2.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-base/21.0.2/javafx-base-21.0.2-mac-aarch64.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-controls/21.0.2/javafx-controls-21.0.2.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-controls/21.0.2/javafx-controls-21.0.2-mac-aarch64.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-fxml/21.0.2/javafx-fxml-21.0.2.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-fxml/21.0.2/javafx-fxml-21.0.2-mac-aarch64.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-graphics/21.0.2/javafx-graphics-21.0.2.jar!/" />
+      <root url="jar://$USER_HOME$/.m2/repository/org/openjfx/javafx-graphics/21.0.2/javafx-graphics-21.0.2-mac-aarch64.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
